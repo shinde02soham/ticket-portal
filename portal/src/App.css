@@ -1,0 +1,94 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 20px;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#root > div {
+  max-width: 1100px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #ff2222;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #ff3333;
+  margin: 20px 0;
+  text-align: center;
+}
+
+h3 {
+  color: white;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+p {
+  color: #ccc;
+}
+
+.logout-btn {
+  background: #c00000;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  float: right;
+  margin-bottom: 20px;
+}
+
+.logout-btn:hover {
+  background: #ff0000;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+.ticket-form-container {
+  max-width: 650px;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.ticket-list {
+  max-width: 850px;
+  width: 100%;
+  margin: 20px auto;
+}
+
+.ticket-details {
+  max-width: 750px;
+  width: 100%;
+  margin: 25px auto;
+  padding: 18px;
+}
+
+
+
+
+
+#root p {
+  text-align: center;
+}
+
+#root h2 {
+  text-align: center;
+}

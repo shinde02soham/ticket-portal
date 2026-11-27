@@ -1,0 +1,106 @@
+
+.ticket-details {
+  background: #171717;
+  color: #ffffff;
+  max-width: 750px;
+  width: 100%;
+  padding: 20px;
+  margin: 25px auto;
+  border: 1px solid #333;
+  border-left: 4px solid #c00000;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.ticket-details h2 {
+  color: #ff2222;
+  font-size: 22px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 12px;
+  text-align: center;
+}
+
+.ticket-details h3 {
+  color: #ff3333;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+
+.ticket-details p {
+  margin: 12px 0;
+  color: #cccccc;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.ticket-details p b {
+  color: #ffffff;
+}
+
+.ticket-details textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 90px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 6px;
+  resize: vertical;
+  outline: none;
+}
+
+.ticket-details textarea:focus {
+  border-color: #c00000;
+}
+
+.ticket-details select {
+  padding: 9px;
+  margin: 8px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 5px;
+  outline: none;
+}
+
+.ticket-details button {
+  background: #c00000;
+  color: white;
+  padding: 9px 14px;
+  margin: 7px 5px 7px 0;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.ticket-details button:hover {
+  background: #ff0000;
+}
+
+.ticket-details > div {
+  background: #222;
+  padding: 12px 15px;
+  margin: 12px 0;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .ticket-details {
+    padding: 15px;
+  }
+
+  .ticket-details button {
+    width: 100%;
+    margin: 6px 0;
+  }
+
+  .ticket-details select {
+    max-width: 100%;
+  }
+}

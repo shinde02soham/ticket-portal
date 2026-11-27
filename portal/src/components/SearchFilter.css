@@ -1,0 +1,51 @@
+
+.search-filter {
+  display: flex;
+  gap: 10px;
+  max-width: 750px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 12px;
+  background: #171717;
+  border: 1px solid #333;
+  border-radius: 8px;
+  align-items: center;
+}
+
+.search-filter input,
+.search-filter select {
+  flex: 1;
+  min-width: 0;
+  padding: 9px 12px;
+  background: #222;
+  color: white;
+  border: 1px solid #444;
+  border-radius: 6px;
+  outline: none;
+  font-size: 13px;
+}
+
+.search-filter input:focus,
+.search-filter select:focus {
+  border-color: #c00000;
+}
+
+.search-filter input::placeholder {
+  color: #999;
+}
+
+.search-filter select option {
+  background: #222;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .search-filter {
+    flex-direction: column;
+  }
+
+  .search-filter input,
+  .search-filter select {
+    width: 100%;
+  }
+}
